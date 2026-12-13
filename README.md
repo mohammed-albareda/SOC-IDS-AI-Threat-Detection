@@ -272,8 +272,10 @@ Additional feature selection decisions are documented in the Model Card.
 ## 👨‍💻 Developer
 
 **Mohammed Ameen Saleh AlBareda**
-
+- **GitHub:** [mohammed-albareda](https://github.com/mohammed-albareda)
+- **LinkedIn:** [Mohammed
+  Al-Bareda](https://www.linkedin.com/in/Mohammed-Albareda)
+- **Email:** <mohmmedas2004@gmail.com>
+- **Phone / WhatsApp:** [+967 775 503 801](tel:+967775503801)
+- **Location:** Sana’a, Yemen
 Cybersecurity Student | SOC Analyst Trainee | Published Researcher
-
-- GitHub: https://github.com/mohammed-albareda
-- LinkedIn: https://www.linkedin.com/in/mohammed-albareda/
